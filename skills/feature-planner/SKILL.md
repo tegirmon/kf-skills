@@ -14,3 +14,5 @@ description: Scope a feature, write a technical plan document, and create a stru
 4. **Create GitHub Issue**: Check `gh auth status`. Create the issue from the plan:
    ```bash
    gh issue create --title "<type>: <concise summary>" --body-file docs/plans/<kebab-slug>.md
+   ```
+5. **Handoff**: Report the created issue number, URL, and the exact `@feature-implement` command to start work.
